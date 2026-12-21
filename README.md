@@ -1,4 +1,4 @@
-# Scripts automation of working with text, pdf invoices for accounting
+# Invoice PDF Automation for Accounting
 
 Google Apps Script project that collects PDF invoices from Gmail, extracts their text, parses billing dates, files the documents in Google Drive, and writes a row for each invoice into a spreadsheet used for accounting.
 
